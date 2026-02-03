@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>اتصل بنا</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            background: #f4f4f4;
+        }
+
+        .contact-container {
+            width: 400px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .company-email {
+            text-align: center;
+            margin-top: 15px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contact-container">
+    <h2>اتصل بنا</h2>
+
+    <form onsubmit="sendForm(event)">
+        <label>اسم المرسل</label>
+        <input type="text" name="name">
+
+        <label>البريد الإلكتروني</label>
+        <input type="email" name="email">
+
+        <label>الرسالة</label>
+        <textarea name="message" rows="4"></textarea>
+
+        <button type="submit">إرسال</button>
+    </form>
+
+    <div class="company-email">
+        بريد الشركة: holeinone@google.com
+    </div>
+</div>
+
+<!-- صوت الإرسال -->
+<audio id="sendSound">
+    <source src="https://www.soundjay.com/buttons/sounds/button-3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    function sendForm(event) {
+        event.preventDefault(); // يمنع إعادة تحميل الصفحة
+
+        // تشغيل الصوت
+        document.getElementById("sendSound").play();
+
+        // محاكاة الإرسال
+        setTimeout(() => {
+            alert("تم إرسال الرسالة بنجاح!");
+        }, 300);
+    }
+</script>
+
+</body>
+</html>

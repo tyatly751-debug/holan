@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الصفحة الرئيسية</title>
+
+    <!-- تعطيل التوافق مع الجوال عمداً -->
+    <meta name="viewport" content="width=1200">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #0b3d2e; /* أخضر غامق */
+            overflow-x: visible; /* إظهار الفراغ في الجوال */
+            transform-origin: top center;
+        }
+
+        /* حاوية ثابتة العرض */
+        .container {
+            width: 1200px; /* عرض ثابت */
+            margin: 0 auto;
+            background-color: #0b3d2e;
+        }
+
+        /* الهيدر */
+        header {
+            background-color: #4e1770; /* بنفسجي */
+            padding: 20px;
+            text-align: center;
+        }
+
+        header a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        header a:hover {
+            color: #d1c4e9;
+        }
+
+        /* الشعار */
+        .logo {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .logo img {
+            width: 200px;
+        }
+
+        /* معرض الصور */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            border: 3px solid #3b0a55;
+        }
+
+        /* أزرار التكبير والتصغير */
+        .zoom-controls {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .zoom-controls button {
+            padding: 10px 25px;
+            font-size: 16px;
+            margin: 0 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            background-color: #6a1b9a;
+            color: white;
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: #6a1b9a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer img {
+            width: 35px;
+            margin: 0 8px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body id="page">
+
+<div class="container">
+
+    <header>
+        <!-- أسماء روابط غير مناسبة -->
+        <a href="#">صفحة X</a>
+        <a href="#">رابط تجريبي</a>
+        <a href="#">قسم غير معروف</a>
+        <a href="#">واجهة رقم 9</a>
+    </header>
+
+    <div class="logo">
+        <img src="https://via.placeholder.com/200x120?text=LOGO" alt="شعار الموقع">
+    </div>
+
+    <section class="gallery">
+        <img src="https://via.placeholder.com/400x250">
+        <img src="https://via.placeholder.com/400x250">
+        <img src="https://via.placeholder.com/400x250">
+        <img src="https://via.placeholder.com/400x250">
+        <img src="https://via.placeholder.com/400x250">
+        <img src="https://via.placeholder.com/400x250">
+    </section>
+
+    <div class="zoom-controls">
+        <button onclick="zoomIn()">تكبير +</button>
+        <button onclick="zoomOut()">تصغير −</button>
+    </div>
+
+    <footer>
+        <p>معلومات الموقع: نموذج صفحة رئيسية تجريبية</p>
+        <p>📞 رقم الاتصال: 0781234567</p>
+        <p>📧 البريد الإلكتروني: site@test.com</p>
+
+        <p>تابعنا:</p>
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook">
+            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        </div>
+    </footer>
+
+</div>
+
+<script>
+    let scale = 1;
+
+    function zoomIn() {
+        scale += 0.1;
+        document.getElementById("page").style.transform = "scale(" + scale + ")";
+    }
+
+    function zoomOut() {
+        scale -= 0.1;
+        document.getElementById("page").style.transform = "scale(" + scale + ")";
+    }
+</script>
+
+</body>
+</html>

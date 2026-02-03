@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحة الحجز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- الهيدر -->
+<header>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="contact.html">اتصل بنا</a>
+    </nav>
+</header>
+
+</header>
+
+<!-- شريط تنقل منتصف الصفحة -->
+<div class="center-nav">
+    <span>نظام الحجز</span>
+</div>
+
+<!-- نموذج الحجز -->
+<section class="booking-section">
+    <h2>تأكيد الحجز</h2>
+
+    <form id="bookingForm">
+        <label>البريد الإلكتروني</label>
+        <input type="text" id="email" required>
+
+        <label>رقم الهاتف</label>
+        <input type="text" id="phone" required>
+
+        <label>نوع الحزمة</label>
+        <select id="package">
+            <option value="">اختر نوع الحزمة</option>
+            <option value="triple">جولة ثلاثية</option>
+            <option value="five">جولة خماسية</option>
+            <option value="relax">استجمام</option>
+        </select>
+
+        <button type="submit">تأكيد الحجز</button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<!-- الفوتر -->
+<footer>
+    <p>منتجع الجولف © 2026</p>
+    <p>📞 0781234567 | 📧 booking@golfresort.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
